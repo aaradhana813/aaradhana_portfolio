@@ -4,116 +4,183 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aaradhana | Portfolio</title>
+
+<title>Aaradhana | Web Developer Portfolio</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #0f172a;
-  color: white;
-  line-height: 1.6;
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+    line-height: 1.7;
 }
 
 header {
-  padding: 25px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #111c33;
+    background: #111c33;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .logo {
-  color: #38bdf8;
-  font-size: 23px;
-  font-weight: bold;
+    color: #38bdf8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
 }
 
 .hero {
-  padding: 90px 8%;
-  text-align: center;
+    min-height: 430px;
+    padding: 100px 7%;
+    text-align: center;
+    background: linear-gradient(135deg, #111c33, #172554);
 }
 
 .hero h1 {
-  font-size: 42px;
-  margin-bottom: 10px;
+    font-size: 38px;
+    margin-bottom: 12px;
 }
 
 .hero h1 span {
-  color: #38bdf8;
+    color: #38bdf8;
+}
+
+.hero h3 {
+    color: #93c5fd;
 }
 
 .hero p {
-  color: #cbd5e1;
-  margin: 15px 0;
+    color: #cbd5e1;
+    margin: 18px auto;
+    max-width: 550px;
 }
 
 .btn {
-  display: inline-block;
-  background: #38bdf8;
-  color: #0f172a;
-  padding: 12px 25px;
-  border-radius: 25px;
-  text-decoration: none;
-  margin-top: 15px;
-  font-weight: bold;
+    display: inline-block;
+    background: #38bdf8;
+    color: #0b1120;
+    padding: 11px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.btn:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
 }
 
 section {
-  padding: 45px 8%;
+    padding: 65px 8%;
 }
 
-h2 {
-  color: #38bdf8;
-  margin-bottom: 20px;
+.section-title {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 28px;
+    margin-bottom: 30px;
 }
 
 .card {
-  background: #1e293b;
-  padding: 22px;
-  border-radius: 12px;
-  margin-bottom: 15px;
+    background: #172338;
+    border: 1px solid #263750;
+    border-radius: 14px;
+    padding: 23px;
+    margin-bottom: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #7dd3fc;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #cbd5e1;
 }
 
 .skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
 }
 
 .skills span {
-  background: #1e293b;
-  padding: 10px 16px;
-  border-radius: 20px;
+    background: #172338;
+    border: 1px solid #38bdf8;
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 25px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
 }
 
 footer {
-  text-align: center;
-  padding: 25px;
-  background: #111c33;
-  color: #cbd5e1;
+    background: #111c33;
+    text-align: center;
+    padding: 25px 10px;
+    color: #cbd5e1;
 }
 
 @media(max-width: 600px) {
-  .hero h1 {
-    font-size: 32px;
-  }
+    header {
+        flex-direction: column;
+    }
 
-  header {
-    flex-direction: column;
-    gap: 12px;
-  }
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
 }
 </style>
 </head>
@@ -121,58 +188,155 @@ footer {
 <body>
 
 <header>
-  <div class="logo">Aaradhana.</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <div class="logo">Aaradhana.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<div class="hero">
-  <h1>Hi, I'm <span>Aaradhana!</span></h1>
-  <h3>Aspiring Web Developer</h3>
-  <p>I am learning web development and building my skills step by step.</p>
-  <a href="#about" class="btn">Explore My Portfolio</a>
+<div class="hero" id="home">
+    <h1>Hello, I'm <span>Aaradhana!</span></h1>
+
+    <h3>Aspiring Web Developer</h3>
+
+    <p>
+        I am a B.Com Computer Applications student
+        interested in web development and technology.
+        I enjoy learning new skills and creating projects.
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
 </div>
 
 <section id="about">
-  <h2>About Me</h2>
-  <div class="card">
-    I am a B.Com (Computer Applications) student
-    interested in technology and web development.
-    I am a quick learner and enjoy learning new things.
-  </div>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a B.Com (Computer Applications) student
+            from Pune. I have a basic understanding of
+            programming and web development.
+
+            I am a quick learner, hardworking and always
+            interested in learning new technologies.
+            I am looking for opportunities to improve
+            my skills and gain practical experience.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="card">
+        <h3>B.Com (Computer Applications)</h3>
+        <p>Sarhad College, Pune</p>
+        <p>Currently Pursuing</p>
+    </div>
+
+    <div class="card">
+        <h3>HSC - Commerce</h3>
+        <p>Abhinav College, Pune</p>
+    </div>
+
+    <div class="card">
+        <h3>SSC</h3>
+        <p>Chintamani Madhyamik Vidya Mandir</p>
+    </div>
 </section>
 
 <section id="skills">
-  <h2>My Skills</h2>
-  <div class="skills">
-    <span>Basic HTML</span>
-    <span>Basic CSS</span>
-    <span>Basic PHP</span>
-    <span>Basic Java</span>
-    <span>Basic Python</span>
-  </div>
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills">
+        <span>Basic HTML</span>
+        <span>Basic CSS</span>
+        <span>Basic PHP</span>
+        <span>Basic Java</span>
+        <span>Basic Python</span>
+        <span>Quick Learning</span>
+        <span>Teamwork</span>
+        <span>Problem Solving</span>
+    </div>
 </section>
 
-<section>
-  <h2>My Projects</h2>
-  <div class="card">
-    <h3>Personal Portfolio Website</h3>
-    <p>My first website created using HTML and CSS.</p>
-  </div>
+<section id="projects">
+    <h2 class="section-title">My College Projects</h2>
+
+    <div class="card">
+        <h3>01. Sports Gallery</h3>
+        <p>
+            A college academic project developed
+            as part of my coursework.
+        </p>
+        <p><strong>Category:</strong> College Project</p>
+    </div>
+
+    <div class="card">
+        <h3>02. Medical Inventory</h3>
+        <p>
+            A college academic project developed
+            as part of my coursework.
+        </p>
+        <p><strong>Category:</strong> College Project</p>
+    </div>
+
+    <div class="card">
+        <h3>03. Aash Cosmetics</h3>
+        <p>
+            A college academic project developed
+            as part of my coursework.
+        </p>
+        <p><strong>Category:</strong> College Project</p>
+    </div>
 </section>
 
-<section id="contact">
-  <h2>Contact Me</h2>
-  <div class="card">
-    Email: jokareaaradhana@gmail.com
-  </div>
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="card">
+        <h3>Frankfinn Certificate Course</h3>
+        <p>
+            Aviation, Hospitality, Travel
+            & Customer Service
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Amadeus GDS</h3>
+        <p>Certificate</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="card">
+        <p>Email:</p>
+        <p>
+            <a href="mailto:jokareaaradhana@gmail.com">
+                jokareaaradhana@gmail.com
+            </a>
+        </p>
+
+        <p style="margin-top:15px;">
+            Location: Pune, Maharashtra
+        </p>
+    </div>
+
+    <a href="mailto:jokareaaradhana@gmail.com"
+       class="btn">Send Me an Email</a>
 </section>
 
 <footer>
-  © 2026 Aaradhana | My Portfolio
+    <p>© 2026 Aaradhana | Personal Portfolio</p>
+    <p>Designed with HTML & CSS</p>
 </footer>
 
 </body>
